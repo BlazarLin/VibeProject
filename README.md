@@ -38,7 +38,9 @@
 | [pi-harbor_2.1.0_amd64.deb](https://github.com/BlazarLin/Pi-Harbor/releases/download/v2.1.0/pi-harbor_2.1.0_amd64.deb) | Ubuntu / Debian（跨平台版）：安装到 `/opt/pi-harbor`，提供 `pi-harbor` 命令与桌面图标 | 35.7 MB |
 | [Pi-Harbor-linux-x64.tar.gz](https://github.com/BlazarLin/Pi-Harbor/releases/download/v2.1.0/Pi-Harbor-linux-x64.tar.gz) | Linux 便携版（跨平台版）：解压后直接运行，或执行包内 `install-linux.sh` | 45.1 MB |
 
-[版本说明与 SHA256SUMS](https://github.com/BlazarLin/Pi-Harbor/releases/tag/v2.1.0) · 已验证 Pi 0.85.1、Windows 10/11 x64、Ubuntu 24.04 x64。
+[版本说明与 SHA256SUMS](https://github.com/BlazarLin/Pi-Harbor/releases/tag/v2.1.0) · 已验证 Pi 0.85.1、Windows 10/11 x64、Ubuntu 24.04 x64。所有包均自带 .NET 运行库。
+
+> 说明：v2.1.0 Release 的实际资产仍同时包含 WPF 传统版（`Pi-Harbor-Setup-win-x64.exe`、`Pi-Harbor-win-x64.zip`）与 Avalonia 跨平台版（`Pi-Harbor-Avalonia-win-x64.zip`）。上游已宣布后续版本统一为 Avalonia 打包、不再发布 WPF 版，届时安装包命名以各版本 Release 页为准。
 
 ### codexUsageWatch v1.3.0（2026-10-08）
 
@@ -109,7 +111,7 @@
 
 ### Pi-Harbor
 
-- **定位**：Pi Session Desk — 本地 Pi 会话的桌面工作台（Windows + Linux），无需启动本地 Web 服务。2.1 起主推基于 Avalonia 的跨平台桌面版，Windows 传统 WPF 版继续提供。
+- **定位**：Pi Session Desk — 本地 Pi 会话的桌面工作台（Windows + Linux），无需启动本地 Web 服务。2.1 起主推基于 Avalonia 的跨平台桌面版；上游已宣布后续版本统一为 Avalonia 打包、停止发布 Windows 传统 WPF 版（v2.1.0 Release 中仍提供 WPF 安装版与便携版）。
 - **界面截图**（2.1.0，独立合成数据）：
 
 ![Pi Harbor 2.1.0 主对话界面与右侧状态栏](docs/images/Pi-Harbor/v2-chat-inspector-quote.png)
