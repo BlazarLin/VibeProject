@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- | --- |
 | [PinReader](https://github.com/BlazarLin/PinReader) | 文档管理工作台：不搬运原文件，统一停靠取阅分散在各目录的 Markdown / HTML / PDF / TXT / 图片文档 | Electron + React + TypeScript + SQLite (FTS5) | 0.1.0（未发布 Release） | 2026-12-12 | 需从源码构建 |
 | [ImageViewer](https://github.com/BlazarLin/ImageViewer) | 面向日常看图与工业视觉调试的图像查看器 | C++ / Qt / OpenCV | v2.5.4 | 2026-11-25 | Windows 安装版 / 便携版、Ubuntu DEB |
-| [Pi-Harbor](https://github.com/BlazarLin/Pi-Harbor) | 本地 Pi 会话的桌面工作台：按项目浏览会话、搜索、继续对话 | C# / .NET 10 / Avalonia（跨平台）+ WPF | v2.1.0 | 2026-12-12 | Windows 跨平台版 / WPF 传统版、Linux DEB / tar.gz |
+| [Pi-Harbor](https://github.com/BlazarLin/Pi-Harbor) | 本地 Pi 会话的桌面工作台：按项目浏览会话、搜索、继续对话 | C# / .NET 10 / Avalonia | v2.1.1 | 2026-12-12 | Windows 安装版 / 便携版、Linux DEB / tar.gz |
 | [PackageTools](https://github.com/BlazarLin/PackageTools) | 打包助手：把程序目录或 ZIP 制作为中文向导的 Windows 安装包 | .NET（Windows x64 自包含） | 未发布 Release | 2026-11-13 | 需从源码构建 |
 | [codexUsageWatch](https://github.com/BlazarLin/codexUsageWatch) | 桌面悬浮窗：实时监视 Codex 剩余用量与重置倒计时 | Python / PyQt5 | v1.3.0 | 2026-10-08 | Windows 安装版 / 便携版 |
 
@@ -28,19 +28,16 @@
 
 [版本说明与 SHA-256](https://github.com/BlazarLin/ImageViewer/releases/tag/v2.5.4) · 两种 Windows 包均无需预装 Qt / OpenCV。
 
-### Pi-Harbor v2.1.0（2026-12-12）
+### Pi-Harbor v2.1.1（2026-12-12）
 
 | 文件 | 说明 | 大小 |
 | --- | --- | --- |
-| [Pi-Harbor-Avalonia-win-x64.zip](https://github.com/BlazarLin/Pi-Harbor/releases/download/v2.1.0/Pi-Harbor-Avalonia-win-x64.zip) | **推荐** · Windows 跨平台桌面版（Avalonia，2.1 全新界面）便携版：解压后运行 `Pi-Harbor-Avalonia.exe` | 74.4 MB |
-| [Pi-Harbor-Setup-win-x64.exe](https://github.com/BlazarLin/Pi-Harbor/releases/download/v2.1.0/Pi-Harbor-Setup-win-x64.exe) | Windows 传统 WPF 安装版：当前用户安装、开始菜单入口，支持升级与卸载 | 54.7 MB |
-| [Pi-Harbor-win-x64.zip](https://github.com/BlazarLin/Pi-Harbor/releases/download/v2.1.0/Pi-Harbor-win-x64.zip) | Windows 传统 WPF 便携版：解压后运行 `Pi-Harbor.exe` | 78.9 MB |
-| [pi-harbor_2.1.0_amd64.deb](https://github.com/BlazarLin/Pi-Harbor/releases/download/v2.1.0/pi-harbor_2.1.0_amd64.deb) | Ubuntu / Debian（跨平台版）：安装到 `/opt/pi-harbor`，提供 `pi-harbor` 命令与桌面图标 | 35.7 MB |
-| [Pi-Harbor-linux-x64.tar.gz](https://github.com/BlazarLin/Pi-Harbor/releases/download/v2.1.0/Pi-Harbor-linux-x64.tar.gz) | Linux 便携版（跨平台版）：解压后直接运行，或执行包内 `install-linux.sh` | 45.1 MB |
+| [Pi-Harbor-Setup-win-x64.exe](https://github.com/BlazarLin/Pi-Harbor/releases/download/v2.1.1/Pi-Harbor-Setup-win-x64.exe) | **推荐** · Windows x64 直装版：Avalonia 跨平台桌面版安装器，当前用户安装、开始菜单入口、可选桌面快捷方式，支持覆盖升级与干净卸载 | 51.4 MB |
+| [Pi-Harbor-win-x64.zip](https://github.com/BlazarLin/Pi-Harbor/releases/download/v2.1.1/Pi-Harbor-win-x64.zip) | Windows x64 便携版（Avalonia 跨平台桌面版）：解压后运行 `Pi-Harbor-Avalonia.exe` | 74.4 MB |
+| [pi-harbor_2.1.1_amd64.deb](https://github.com/BlazarLin/Pi-Harbor/releases/download/v2.1.1/pi-harbor_2.1.1_amd64.deb) | Ubuntu / Debian：安装到 `/opt/pi-harbor`，提供 `pi-harbor` 命令与桌面图标 | 35.7 MB |
+| [Pi-Harbor-linux-x64.tar.gz](https://github.com/BlazarLin/Pi-Harbor/releases/download/v2.1.1/Pi-Harbor-linux-x64.tar.gz) | Linux 便携版：解压后直接运行，或执行包内 `install-linux.sh` | 45.1 MB |
 
-[版本说明与 SHA256SUMS](https://github.com/BlazarLin/Pi-Harbor/releases/tag/v2.1.0) · 已验证 Pi 0.85.1、Windows 10/11 x64、Ubuntu 24.04 x64。所有包均自带 .NET 运行库。
-
-> 说明：v2.1.0 Release 的实际资产仍同时包含 WPF 传统版（`Pi-Harbor-Setup-win-x64.exe`、`Pi-Harbor-win-x64.zip`）与 Avalonia 跨平台版（`Pi-Harbor-Avalonia-win-x64.zip`）。上游已宣布后续版本统一为 Avalonia 打包、不再发布 WPF 版，届时安装包命名以各版本 Release 页为准。
+[版本说明与 SHA256SUMS](https://github.com/BlazarLin/Pi-Harbor/releases/tag/v2.1.1) · 已验证 Pi 0.85.1、Windows 10/11 x64、Ubuntu 24.04 x64。所有包均自带 .NET 运行库；自 v2.1.1 起 Windows 安装版与便携版统一由 Avalonia 跨平台前端构建，不再发布传统 WPF 版。
 
 ### codexUsageWatch v1.3.0（2026-10-08）
 
@@ -111,7 +108,7 @@
 
 ### Pi-Harbor
 
-- **定位**：Pi Session Desk — 本地 Pi 会话的桌面工作台（Windows + Linux），无需启动本地 Web 服务。2.1 起主推基于 Avalonia 的跨平台桌面版；上游已宣布后续版本统一为 Avalonia 打包、停止发布 Windows 传统 WPF 版（v2.1.0 Release 中仍提供 WPF 安装版与便携版）。
+- **定位**：Pi Session Desk — 本地 Pi 会话的桌面工作台（Windows + Linux），无需启动本地 Web 服务。自 v2.1.1 起所有安装包统一由 Avalonia 跨平台前端构建，不再发布 Windows 传统 WPF 版。
 - **界面截图**（2.1.0，独立合成数据）：
 
 ![Pi Harbor 2.1.0 主对话界面与右侧状态栏](docs/images/Pi-Harbor/v2-chat-inspector-quote.png)
